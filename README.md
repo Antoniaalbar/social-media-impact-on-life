@@ -64,6 +64,12 @@ The relational model consists of seven main tables:
 | frecuencias_comparacion | Social comparison frequency categories. |
 | impactos_generales | Overall impact categories. |
 
+### Entity-Relationship Diagram
+
+The following diagram illustrates the relational database structure, including the main student table, catalog tables, primary keys, foreign keys, and relationships.
+
+![Entity-Relationship Diagram](03_MODELAMIENTO/01_DER.png)
+
 The database also includes:
 
 - `stg_social_media_original`: Staging table for importing the original dataset.
